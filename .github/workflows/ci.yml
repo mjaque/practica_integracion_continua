@@ -31,7 +31,7 @@ jobs:
             "https://github.com/checkstyle/checkstyle/releases/download/checkstyle-14.5.0/checkstyle-14.5.0-all.jar"
           curl -ssL -o lib/checkstyle.tgz \
             "https://github.com/spotbugs/spotbugs/releases/download/4.10.5/spotbugs-4.10.5.tgz"
-          tar -xzf lib/spotbugs.tgz
+          tar -xzf lib/spotbugs-4.10.5.tgz
           mv spotbugs-4.10.5 lib/
           rm lib/spotbugs.tgz
 
