@@ -20,3 +20,7 @@ jobs:
         run: |
           mkdir compilados
           javac -d compilados fuentes/com/iescastelar/*.java
+
+      - name: Generar Documentación
+        run: |
+          javadoc -d docs -author -version fuentes/com/iescastelar/*.java
